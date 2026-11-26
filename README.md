@@ -6,7 +6,7 @@ The dataset contains about a million timestamped weather observations for ten ma
 
 This program uses Pandas to filter, sort, aggregate, and analyze the records. It answers two questions: which location has the highest average temperature, and which location has the highest average humidity? This program also calculates Z-scores and consecutive percentage changes for the selected metric. An optional graph compares average temperature by location. Add `--plot` to save `weather_analysis.png` to see a graph of the average temperatures by location.
 
-[Software Demo Video](http://youtube.link.goes.here)
+[Software Demo Video](https://youtu.be/OVVtTy_UB50)
 
 # Data Analysis Results
  
